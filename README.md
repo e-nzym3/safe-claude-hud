@@ -1,4 +1,4 @@
-# claude-hud
+# safe-claude-hud
 
 A minimal, dependency-free HUD for [Claude Code](https://claude.ai/claude-code) that displays context window usage and token counts directly in the status line beneath the input area.
 
